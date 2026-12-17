@@ -1,0 +1,4 @@
+﻿deposito,reservas,tasa_cancelacion_pct,antelacion_mediana_dias,noches_medianas,estancias_validas_precio,precio_mediano_noche,porcentaje_reservas
+Sin depósito,104461,28.401987344559217,57.0,3.0,73169,94.5,87.62771579565472
+No reembolsable,14587,99.36244601357373,183.0,2.0,93,83.83,12.23638956463384
+Reembolsable,162,22.22222222222222,169.0,4.0,126,66.0,0.1358946397114336

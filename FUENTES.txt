@@ -1,0 +1,42 @@
+FUENTES DEL PROYECTO
+
+1. Conjunto de datos
+Título: Hotel booking demand datasets
+Autores: Nuno Antonio, Ana de Almeida y Luís Nunes
+Publicación: Data in Brief, volumen 22 (2019), páginas 41-49
+DOI: https://doi.org/10.1016/j.dib.2018.11.126
+Artículo en acceso abierto: https://repositorio.iscte-iul.pt/handle/10071/16929
+Licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+Contenido declarado: dos hoteles de Portugal. H1 es un hotel resort del Algarve
+(40.060 reservas) y H2 un hotel de ciudad de Lisboa (79.330 reservas).
+Periodo: reservas con llegada prevista entre el 1 de julio de 2015 y el
+31 de agosto de 2017, tanto las realizadas como las canceladas.
+Cada fila representa una reserva. Los autores eliminaron los datos que
+identifican al hotel y a los clientes.
+
+2. Copia utilizada
+Archivo: hotels.csv (une H1 y H2 en una sola tabla con la columna "hotel")
+Publicado por: TidyTuesday (R for Data Science), semana del 11/02/2020
+Enlace: https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-02-11
+Descarga: https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-11/hotels.csv
+Descargado el 12/12/2026.
+Comprobación: 119.390 filas y 32 columnas, que coinciden con 40.060 + 79.330.
+Huella SHA-256 del CSV:
+7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06
+El mismo conjunto también está publicado en Kaggle como "Hotel booking demand".
+GitHub y Kaggle son plataformas de publicación, no fuentes distintas de datos.
+
+3. Definiciones tomadas de la documentación de los autores
+- "NULL" en agencia (agent) y empresa (company) no es un dato ausente:
+  significa "no aplica" (por ejemplo, reserva que no llegó por agencia).
+- "Undefined" y "SC" en régimen de comidas significan lo mismo: sin comidas.
+- ADR (precio medio por noche) = suma de las transacciones de alojamiento
+  dividida entre el número de noches. La documentación no indica la moneda.
+Comprobado en los propios datos: is_canceled vale 1 en las 43.017 reservas con
+estado "Canceled" y también en las 1.207 con estado "No-Show" (no presentado).
+
+CONSERVACIÓN DEL ORIGINAL
+El CSV se distribuye comprimido en datos/originales/hotels.zip.
+El script scripts/00_extraer_originales.py lo recupera sin cambiar su
+contenido. Los métodos y resultados se explican en README.md y en
+resultados/informe_final.txt.

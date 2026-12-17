@@ -1,0 +1,183 @@
+﻿id_fila,hotel,fecha_llegada,estado,adultos,ninos,bebes,noches,precio_medio_noche,segmento,motivo,tratamiento
+2225,Hotel resort,2015-10-06,Estancia realizada,0,0.0,0,3,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+2410,Hotel resort,2015-10-12,Estancia realizada,0,0.0,0,0,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+3182,Hotel resort,2015-11-20,Estancia realizada,0,0.0,0,3,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+3685,Hotel resort,2015-12-30,Estancia realizada,0,0.0,0,5,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+3709,Hotel resort,2015-12-30,Estancia realizada,0,0.0,0,6,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+4128,Hotel resort,2016-02-15,Cancelada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+9377,Hotel resort,2016-11-21,Cancelada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+31766,Hotel resort,2016-12-27,Estancia realizada,0,0.0,0,10,28.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+32030,Hotel resort,2017-01-14,Estancia realizada,0,0.0,0,1,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+32828,Hotel resort,2017-01-25,Estancia realizada,0,0.0,0,12,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+34850,Hotel resort,2017-03-30,Estancia realizada,0,0.0,0,8,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+34856,Hotel resort,2017-03-30,Estancia realizada,0,0.0,0,8,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+37460,Hotel resort,2017-06-18,Estancia realizada,0,0.0,0,7,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+40393,Hotel de ciudad,2015-07-23,Estancia realizada,0,0.0,0,7,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+40923,Hotel de ciudad,2015-08-09,Estancia realizada,0,0.0,0,2,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+41021,Hotel de ciudad,2015-08-10,Estancia realizada,0,0.0,0,29,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+41057,Hotel de ciudad,2015-08-11,Estancia realizada,0,0.0,0,4,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+42453,Hotel de ciudad,2015-09-06,Cancelada,0,0.0,0,2,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+42592,Hotel de ciudad,2015-09-07,Estancia realizada,0,0.0,0,5,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+42872,Hotel de ciudad,2015-09-11,Estancia realizada,0,0.0,0,2,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+42935,Hotel de ciudad,2015-09-11,Estancia realizada,0,0.0,0,1,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+47167,Hotel de ciudad,2016-02-11,No presentado,0,0.0,0,3,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+47181,Hotel de ciudad,2016-02-12,Estancia realizada,0,0.0,0,1,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+47445,Hotel de ciudad,2016-02-21,Estancia realizada,0,0.0,0,6,56.27,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+49265,Hotel de ciudad,2016-04-08,Cancelada,0,0.0,0,5,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+50702,Hotel de ciudad,2016-05-05,Estancia realizada,0,0.0,0,6,50.87,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+50703,Hotel de ciudad,2016-05-05,Estancia realizada,0,0.0,0,6,50.87,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+54026,Hotel de ciudad,2016-07-06,Estancia realizada,0,0.0,0,4,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+54038,Hotel de ciudad,2016-07-06,Cancelada,0,0.0,0,6,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+54048,Hotel de ciudad,2016-07-06,Cancelada,0,0.0,0,6,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+54094,Hotel de ciudad,2016-07-06,Cancelada,0,0.0,0,6,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+55810,Hotel de ciudad,2016-08-21,Estancia realizada,0,0.0,0,8,57.3,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+60652,Hotel de ciudad,2016-11-17,Cancelada,0,0.0,0,15,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+61245,Hotel de ciudad,2016-12-06,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+61246,Hotel de ciudad,2016-12-06,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+61250,Hotel de ciudad,2016-12-06,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+62968,Hotel de ciudad,2017-01-25,Cancelada,0,0.0,0,2,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+63797,Hotel de ciudad,2017-02-21,Cancelada,0,0.0,0,3,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+64783,Hotel de ciudad,2017-03-16,Cancelada,0,0.0,0,3,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+65908,Hotel de ciudad,2017-04-10,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+65909,Hotel de ciudad,2017-04-10,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+65910,Hotel de ciudad,2017-04-10,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+65911,Hotel de ciudad,2017-04-10,Cancelada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+69669,Hotel de ciudad,2017-06-03,Cancelada,0,0.0,0,3,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+72968,Hotel de ciudad,2017-08-11,Cancelada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+72969,Hotel de ciudad,2017-08-11,Cancelada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+76621,Hotel de ciudad,2015-07-25,Estancia realizada,0,0.0,0,4,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+76986,Hotel de ciudad,2015-08-11,Estancia realizada,0,0.0,0,12,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+77002,Hotel de ciudad,2015-08-26,Estancia realizada,0,0.0,0,1,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+77004,Hotel de ciudad,2015-08-27,Estancia realizada,0,0.0,0,1,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+77448,Hotel de ciudad,2015-10-15,Estancia realizada,0,0.0,0,0,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+77999,Hotel de ciudad,2015-09-24,Estancia realizada,0,0.0,0,6,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+78258,Hotel de ciudad,2015-10-03,Estancia realizada,0,0.0,0,4,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+78587,Hotel de ciudad,2015-11-30,Estancia realizada,0,0.0,0,3,6.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+78673,Hotel de ciudad,2015-10-14,Estancia realizada,0,0.0,0,1,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+79078,Hotel de ciudad,2015-10-16,Estancia realizada,0,0.0,0,5,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+79808,Hotel de ciudad,2016-07-06,Cancelada,0,0.0,0,6,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+79809,Hotel de ciudad,2016-07-06,Cancelada,0,0.0,0,6,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+80073,Hotel de ciudad,2015-11-11,Estancia realizada,0,0.0,0,0,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+81482,Hotel de ciudad,2015-12-11,Estancia realizada,0,0.0,0,1,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+82265,Hotel de ciudad,2015-12-24,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+82266,Hotel de ciudad,2015-12-24,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+82267,Hotel de ciudad,2015-12-24,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+82268,Hotel de ciudad,2015-12-24,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+83507,Hotel de ciudad,2016-02-04,Estancia realizada,0,0.0,0,1,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+83811,Hotel de ciudad,2016-02-11,Estancia realizada,0,0.0,0,2,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+84199,Hotel de ciudad,2016-02-14,Estancia realizada,0,0.0,0,8,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+85491,Hotel de ciudad,2016-03-16,Estancia realizada,0,0.0,0,0,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+85492,Hotel de ciudad,2016-03-16,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+85540,Hotel de ciudad,2016-03-12,Estancia realizada,0,0.0,0,5,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+85932,Hotel de ciudad,2016-03-16,Estancia realizada,0,0.0,0,8,3.38,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+88018,Hotel de ciudad,2016-03-11,Estancia realizada,0,0.0,0,49,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+88328,Hotel de ciudad,2016-04-27,Estancia realizada,0,0.0,0,7,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+88329,Hotel de ciudad,2016-05-01,Estancia realizada,0,0.0,0,3,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+88440,Hotel de ciudad,2016-04-30,Estancia realizada,0,0.0,0,6,136.46,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+89360,Hotel de ciudad,2016-12-21,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+89361,Hotel de ciudad,2016-12-21,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+90931,Hotel de ciudad,2016-06-03,Estancia realizada,0,0.0,0,10,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+91429,Hotel de ciudad,2016-06-21,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+92815,Hotel de ciudad,2016-07-05,Estancia realizada,0,0.0,0,7,77.53,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+92963,Hotel de ciudad,2017-03-05,Estancia realizada,0,0.0,0,2,1.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+93205,Hotel de ciudad,2016-07-03,Estancia realizada,0,0.0,0,15,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+93321,Hotel de ciudad,2016-07-19,Estancia realizada,0,0.0,0,1,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+93398,Hotel de ciudad,2016-07-20,Estancia realizada,0,0.0,0,1,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+93754,Hotel de ciudad,2016-07-26,Estancia realizada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+93755,Hotel de ciudad,2016-07-26,Estancia realizada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+94770,Hotel de ciudad,2016-08-05,Estancia realizada,0,0.0,0,4,69.5,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+94822,Hotel de ciudad,2016-08-03,Estancia realizada,0,0.0,0,7,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+95545,Hotel de ciudad,2016-08-16,Estancia realizada,0,0.0,0,4,32.85,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+96600,Hotel de ciudad,2016-08-31,Estancia realizada,0,0.0,0,5,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+96649,Hotel de ciudad,2016-08-27,Estancia realizada,0,0.0,0,9,89.2,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+96811,Hotel de ciudad,2016-08-25,Estancia realizada,0,0.0,0,14,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+98046,Hotel de ciudad,2016-09-20,Estancia realizada,0,0.0,0,4,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+98047,Hotel de ciudad,2016-08-27,Estancia realizada,0,0.0,0,28,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+98493,Hotel de ciudad,2016-09-17,Estancia realizada,0,0.0,0,13,16.92,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+99261,Hotel de ciudad,2016-10-06,Estancia realizada,0,0.0,0,5,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+99339,Hotel de ciudad,2016-10-07,Estancia realizada,0,0.0,0,5,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+99775,Hotel de ciudad,2016-10-12,Estancia realizada,0,0.0,0,5,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+99881,Hotel de ciudad,2016-10-28,Estancia realizada,0,0.0,0,1,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+100274,Hotel de ciudad,2016-10-14,Estancia realizada,0,0.0,0,11,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+100488,Hotel de ciudad,2016-10-28,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+100564,Hotel de ciudad,2016-10-07,Estancia realizada,0,0.0,0,22,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+100781,Hotel de ciudad,2016-11-01,Estancia realizada,0,0.0,0,0,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101330,Hotel de ciudad,2016-11-11,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101400,Hotel de ciudad,2016-11-09,Estancia realizada,0,0.0,0,2,165.38,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101402,Hotel de ciudad,2016-11-07,Estancia realizada,0,0.0,0,4,168.3,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101795,Hotel de ciudad,2016-09-22,Estancia realizada,0,0.0,0,57,8.34,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101805,Hotel de ciudad,2016-11-19,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101806,Hotel de ciudad,2016-11-19,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+101958,Hotel de ciudad,2016-11-17,Estancia realizada,0,0.0,0,4,97.4,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102009,Hotel de ciudad,2016-11-18,Estancia realizada,0,0.0,0,3,92.67,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102055,Hotel de ciudad,2016-11-23,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102056,Hotel de ciudad,2016-11-23,Estancia realizada,0,0.0,0,0,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102130,Hotel de ciudad,2016-11-22,Estancia realizada,0,0.0,0,1,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102151,Hotel de ciudad,2016-11-18,Estancia realizada,0,0.0,0,5,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102156,Hotel de ciudad,2016-11-24,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102158,Hotel de ciudad,2016-11-24,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102186,Hotel de ciudad,2016-11-26,Estancia realizada,0,0.0,0,11,6.4,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102259,Hotel de ciudad,2016-11-26,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102297,Hotel de ciudad,2016-11-26,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102320,Hotel de ciudad,2016-11-16,Estancia realizada,0,0.0,0,10,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102612,Hotel de ciudad,2016-12-03,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102711,Hotel de ciudad,2016-12-05,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102806,Hotel de ciudad,2016-12-06,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+102813,Hotel de ciudad,2016-12-07,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+103265,Hotel de ciudad,2016-12-18,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+103318,Hotel de ciudad,2016-12-20,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+103715,Hotel de ciudad,2016-12-27,Estancia realizada,0,0.0,0,3,20.88,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+103962,Hotel de ciudad,2017-01-03,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+104146,Hotel de ciudad,2016-12-30,Estancia realizada,0,0.0,0,7,1.29,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+104232,Hotel de ciudad,2017-01-09,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+104517,Hotel de ciudad,2017-01-01,Estancia realizada,0,0.0,0,14,27.69,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+105107,Hotel de ciudad,2017-01-30,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+105186,Hotel de ciudad,2017-02-02,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+105631,Hotel de ciudad,2017-02-13,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+105727,Hotel de ciudad,2017-02-15,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+105729,Hotel de ciudad,2017-02-15,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106557,Hotel de ciudad,2017-02-27,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106562,Hotel de ciudad,2017-01-15,Estancia realizada,0,0.0,0,43,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106563,Hotel de ciudad,2017-02-12,Estancia realizada,0,0.0,0,15,35.81,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106571,Hotel de ciudad,2017-02-27,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106648,Hotel de ciudad,2017-03-01,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106707,Hotel de ciudad,2017-03-01,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+106834,Hotel de ciudad,2017-03-01,Estancia realizada,0,0.0,0,3,86.4,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107027,Hotel de ciudad,2017-02-22,Estancia realizada,0,0.0,0,12,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107028,Hotel de ciudad,2017-03-06,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107034,Hotel de ciudad,2017-03-07,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107155,Hotel de ciudad,2017-03-08,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107158,Hotel de ciudad,2017-03-09,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107511,Hotel de ciudad,2017-03-03,Estancia realizada,0,0.0,0,10,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107544,Hotel de ciudad,2017-03-15,Estancia realizada,0,0.0,0,0,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107595,Hotel de ciudad,2017-03-04,Estancia realizada,0,0.0,0,11,8.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107677,Hotel de ciudad,2017-03-17,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107978,Hotel de ciudad,2017-03-21,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+107993,Hotel de ciudad,2017-03-07,Estancia realizada,0,0.0,0,14,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+108234,Hotel de ciudad,2017-03-24,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+108235,Hotel de ciudad,2017-03-24,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+108236,Hotel de ciudad,2017-03-24,Estancia realizada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+109039,Hotel de ciudad,2017-03-09,Estancia realizada,0,0.0,0,27,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+109946,Hotel de ciudad,2017-04-14,Estancia realizada,0,0.0,0,5,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+110281,Hotel de ciudad,2017-04-25,Cancelada,0,0.0,0,0,0.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+110302,Hotel de ciudad,2017-04-20,Estancia realizada,0,0.0,0,5,0.0,Empresas,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111028,Hotel de ciudad,2017-05-05,Estancia realizada,0,0.0,0,0,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111043,Hotel de ciudad,2017-04-27,Estancia realizada,0,0.0,0,8,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111407,Hotel de ciudad,2017-05-09,Estancia realizada,0,0.0,0,1,200.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111532,Hotel de ciudad,2017-05-10,Estancia realizada,0,0.0,0,2,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111710,Hotel de ciudad,2017-05-14,Estancia realizada,0,0.0,0,0,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111711,Hotel de ciudad,2017-05-14,Estancia realizada,0,0.0,0,0,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+111981,Hotel de ciudad,2017-05-17,Estancia realizada,0,0.0,0,1,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+112472,Hotel de ciudad,2017-05-20,Estancia realizada,0,0.0,0,4,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+112559,Hotel de ciudad,2017-05-23,Estancia realizada,0,0.0,0,2,0.0,Directo,"Cero adultos, niños y bebés",Excluida de todo el análisis
+113189,Hotel de ciudad,2017-06-04,Estancia realizada,0,0.0,0,0,0.0,Grupos,"Cero adultos, niños y bebés",Excluida de todo el análisis
+114584,Hotel de ciudad,2017-06-19,Estancia realizada,0,0.0,0,5,90.0,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+114909,Hotel de ciudad,2017-06-28,Estancia realizada,0,0.0,0,0,0.0,Aviación,"Cero adultos, niños y bebés",Excluida de todo el análisis
+114912,Hotel de ciudad,2017-06-28,Estancia realizada,0,0.0,0,0,0.0,Aviación,"Cero adultos, niños y bebés",Excluida de todo el análisis
+115030,Hotel de ciudad,2017-06-27,Estancia realizada,0,0.0,0,3,100.8,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+115092,Hotel de ciudad,2017-06-30,Estancia realizada,0,0.0,0,1,0.0,Cortesía,"Cero adultos, niños y bebés",Excluida de todo el análisis
+116252,Hotel de ciudad,2017-07-15,Estancia realizada,0,0.0,0,2,73.8,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+116535,Hotel de ciudad,2017-07-15,Estancia realizada,0,0.0,0,7,22.86,Agencia online,"Cero adultos, niños y bebés",Excluida de todo el análisis
+117088,Hotel de ciudad,2017-07-27,Estancia realizada,0,0.0,0,2,0.0,Agencia o turoperador offline,"Cero adultos, niños y bebés",Excluida de todo el análisis
+14970,Hotel resort,2017-03-05,Estancia realizada,2,0.0,0,10,-6.38,Grupos,Precio medio por noche negativo,Excluida del análisis de precio
+48516,Hotel de ciudad,2016-03-25,Cancelada,2,0.0,0,1,5400.0,Agencia o turoperador offline,Precio medio por noche superior a 1.000,Excluida del análisis de precio

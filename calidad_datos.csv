@@ -1,0 +1,12 @@
+﻿revision,filas,decision
+Filas del original,119390,Se conservan todas en la tabla limpia
+Valores ausentes en niños,4,Se mantienen vacíos; no se suponen ceros
+País «NULL»,488,Se indica «Sin información»
+Reservas sin agencia («NULL»),16340,"Según los autores, NULL significa «no aplica», no dato ausente"
+Reservas sin empresa («NULL»),112593,"Según los autores, NULL significa «no aplica», no dato ausente"
+Reservas sin huéspedes,180,Incoherentes: excluidas de todo el análisis
+Reservas de cero noches,715,Se conservan; quedan fuera del análisis de precio
+Precio medio por noche negativo,1,Excluido del análisis de precio
+Precio medio por noche superior a 1.000,1,Probable error de registro: excluido del análisis de precio
+Precio medio por noche igual a 0,1959,Se conserva; queda fuera de las medias de precio
+Filas idénticas a otra anterior,31994,Se conservan: sin identificador no se puede confirmar que sean duplicados

@@ -1,0 +1,9 @@
+﻿variable,columna,numero_reservas,correlacion_spearman,correlacion_sin_filas_identicas
+Peticiones especiales,peticiones_especiales,119210,-0.2587431026041487,-0.12785538966279336
+Plazas de parking solicitadas,plazas_parking,119210,-0.19760445508330035,-0.18631598133782798
+Cambios en la reserva,cambios_reserva,119210,-0.1842993890413331,-0.1237645346915256
+Cliente repetidor,cliente_repetidor,119210,-0.08374544952596243,-0.08876389574349534
+Noches reservadas,noches,119210,0.036753517739057655,0.10427698278986462
+Precio medio por noche,precio_medio_noche,119208,0.04989845074715876,0.14209106461019053
+Cancelaciones previas del cliente,cancelaciones_previas,119210,0.2703163545752303,0.1266023854653643
+Antelación de la reserva (días),antelacion_dias,119210,0.3164477365257788,0.2261295856616336
